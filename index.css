@@ -1,0 +1,133 @@
+body {
+    background-image: url(https://static.vecteezy.com/system/resources/previews/022/967/270/large_2x/the-landscape-of-natural-grass-field-with-ai-generated-free-photo.jpg);
+    font-family: Arial, Helvetica, sans-serif;
+    background-attachment: fixed;
+    background-size: cover ;
+}
+h1 {
+    color: #000000;
+    box-shadow: 0 0 15px rgb(0, 0, 0),
+    inset 0 0 15px rgb(167, 206, 255); 
+    position: relative;
+    font-size: 100px;
+    text-align: center;
+    margin-top: 0%;
+    padding-bottom: 100px ;
+}
+.wolk {
+    position: relative;
+    font-size: 35px;
+    text-align: center;
+    margin-top: -10% ;
+}
+.reward {
+    position: relative;
+    margin-left: 34%;
+    width: 100%;
+    max-width: 1000px;
+}
+.we {
+    background-color: rgb(255, 208, 0);
+    padding-bottom: 30px;
+    padding-top: 30px ;
+    border: 3px solid black;
+    border-radius: 30px
+}
+.red {
+    padding-bottom: 1000px;
+}
+.qw {
+    position: relative;
+    margin-top: -69.5% ;
+    margin-left: 34% ;
+    text-align: 35%;
+}
+.ew {
+    text-align: center;
+    font-size: 100%;
+    background-color: rgb(255, 208, 0);
+    padding-bottom: 19px;
+    padding-top: 15px ;
+    padding-left: 15px;
+    padding-right: 15px ;
+    border: 3px solid black;
+    border-radius: 30px
+}
+button {
+    background-color: rgba(0, 38, 255, 0.153);
+    padding: 20px 110px;
+    margin: 10px 10px;
+    border: 2px solid rgb(221, 0, 255);
+    border-radius:40px;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+button:nth-child(1){
+    color: rgb(230, 0, 255);
+    box-shadow: 0 0 15px rgb(230, 0, 255),
+    inset 0 0 15px rgb(230, 0, 255);
+}
+.rrr {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+button:nth-child(2){
+    color: rgb(230, 0, 255);
+    box-shadow: 0 0 15px rgb(230, 0, 255),
+    inset 0 0 15px rgb(230, 0, 255);
+
+}
+button:nth-child(3){
+    color: rgb(230, 0, 255);
+    box-shadow: 0 0 15px rgb(230, 0, 255),
+    inset 0 0 15px rgb(230, 0, 255);
+}
+button:nth-child(4){
+    color: rgb(230, 0, 255);
+    box-shadow: 0 0 15px rgb(230, 0, 255),
+    inset 0 0 15px rgb(230, 0, 255);
+}
+.r{
+    text-align: center;
+    font-size: 50px;
+    margin-top: 510px ;
+    background-color: rgb(255, 208, 0) ;
+    padding: 25px 35px;
+    border: 3px solid black;
+    border-radius: 30px
+
+}
+.qwe {
+    font-size: 30px;
+    background-color:  rgb(225, 255, 0);
+    border: 2px solid black;
+    border-radius: 30px;
+    padding: 20px 10px; 
+    margin-top: 10px;   
+}
+.rr {
+    font-size: 30px;
+    background-color:rgb(225, 255, 0) ;
+    border: 2px solid black;
+    border-radius: 30px;
+    padding: 0px 0px;
+    margin-top: 5px;
+}
+.rty {
+    padding-left: 490px ;
+    margin-top:  -275px;
+}
+.ttt {
+    padding-left: 990px ;
+    margin-top:  -312.5px;
+}
+.p {
+    text-align: center;
+    font-size: 100px;
+}
+
+
